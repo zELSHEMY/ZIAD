@@ -1,0 +1,8 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+  background: #f0f0f0;
+}
+h1 { color: #25D366; }
+#qr-img { width: 250px; margin-top: 20px; border: 4px solid #25D366; border-radius: 12px; }
